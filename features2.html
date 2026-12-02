@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Devil Data</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <!-- <h1>Blue Devil Data</h1> -->
+        <a href="index.html"><img src="images/logo.png" alt="logo" id="logo-img"></a>
+
+        <nav id="header-links">
+            <div class="topnav" id="myTopnav">
+                <!-- page links -->
+                <div class="page-links">
+                    <a href="index.html#home">Home</a>
+                    <a href="features.html" class="active">Features</a>
+                    <a href="contact.html">Contact</a>
+                    <!-- <a href="download.html">Downloads</a> -->
+
+                    <!-- download button -->
+                    <a href="download.html" id="download-btn">Get Started</a>
+                </div>
+                <!-- hamburger icon -->
+                <a href="javascript:void(0);" class="icon" onclick="toggleMenu()">
+                    <img src="../images/icons/menu.svg" alt="">
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+        <section id="features">
+
+            <div id="features-container">
+                <div class="feature-tabs">
+                    <h2 class="features-header">Features</h2>
+
+                    <button class="tablinks active" onclick="openCity(event, 'Reporting')">Fire Reporting</button>
+                    <button class="tablinks" onclick="openCity(event, 'Equipment')">Equipment</button>
+                    <button class="tablinks" onclick="openCity(event, 'Membership')">Membership</button>
+                    <button class="tablinks" onclick="openCity(event, 'Attendance')">Attendance</button>
+                </div>
+
+
+                <div class="feature-content">
+                    <div id="Reporting" class="tabcontent">
+                        <div class="feature" id="fire-reporting">
+                            <div class="feature-text">
+                                <h3>Fire Reporting</h3>
+                                <img src="images/NERIS_Incidents_Screen_Shot.png" alt="NERIS Incidents">
+                                <p>Now accomplished through easy to use pre-formatted forms.</p>
+                                <ul>
+                                    <li>
+                                        <strong>Only answer the questions that apply to your incident.</strong>
+                                        Data Demon guides you through the reporting process, so firefighters aren't
+                                        overwhelmed
+                                        with unnecessary fields.
+                                    </li>
+
+                                    <li>Incidents can be imported through their county 911 CAD system.</li>
+                                    <li>
+                                        Easy to use NERIS compliant software with comprehensive error checking, ensure
+                                        accurate data entry.
+                                    </li>
+                                </ul>
+
+                                <p>As incidents are completed, they are sent directly to NERIS.</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div id="Equipment" class="tabcontent">
+                        <div class="feature" id="equipment-maintenance">
+                    <div class="feature-text">
+                        <h3>Equipment Inventory and Maintenance</h3>
+                        <img src="images/Equipment Maintenance.png" alt="Equipment Inventory and Maintenance">
+                        <p>All fire department equipment and firefighter personnel provided equipment can now be
+                            accounted for and tallied with detailed reports. Yearly equipment accountability and fire
+                            department auditing now becomes much easier.
+                        </p>
+                        <ul>
+                            <li>
+                                Track monthly inspections, annual maintenance or repairs done in house or by outside
+                                vendors, including any cost involved.
+                            </li>
+                            <li>
+                                Recorded and used to generate maintenance and financial reports.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                    </div>
+
+                    <div id="Membership" class="tabcontent">
+                        <div class="feature" id="membership">
+                            <div class="feature-text">
+                                <h3>Membership</h3>
+                                <img src="images/Members.png" alt="">
+                                <p>Personnel information, training records, and inventory are entered and edited at your
+                                    command. </p>
+                                <ul>
+                                    <li>CPR and EMS expiration dates</li>
+                                    <li>Mask fitness test dates</li>
+                                    <li>Yearly physicals</li>
+                                    <li>Driver's license ID numbers</li>
+                                    <!-- ADD -->
+                                    <li>Cancer bill</li>
+                                    <li>Emergency contact information</li>
+                                    <li>Education</li>
+                                </ul>
+                                <p>All available for review and print out for insurance requirements. Photo ID badges
+                                    and
+                                    accountability tags can also be printed for each member.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="Attendance" class="tabcontent">
+                        <div class="feature" id="attendance">
+
+                            <div class="feature-text">
+                                <h3>Attendance</h3>
+                                <img src="images/Event Attendance.png" alt="">
+                                <p>A comprehensive tally of all Fire/EMS calls, drills, meetings, training and
+                                    miscellaneous
+                                    functions that can be customized to your fire department preference. </p>
+                                <ul>
+                                    <li>Mandatory 8 hour minimum yearly safety training records kept for each
+                                        individual.
+                                    </li>
+                                    <li>Report can be provided and printed out for the department as a whole or
+                                        individualized
+                                        for a total of all calls credited for and attended.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <section id="features-shortcuts">
+                <div>
+                    <p>Like what you see?</p>
+                    <a id="download-shortcut" href="download.html">Get Started</a>
+                </div>
+                <!-- <br> -->
+                <div>
+                    <p>Have questions?</p>
+                    <a id="contact-shortcut" href="contact.html">Contact Us</a>
+                </div>
+                <!-- </div> -->
+            </section>
+            <footer>
+                <p>&copy; Blue Devil Data</p>
+            </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

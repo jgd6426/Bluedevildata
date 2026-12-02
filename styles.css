@@ -11,8 +11,8 @@
 body {
     margin: 0;
     padding: 0 5%;
-    background: linear-gradient(#0C1127, #673F3B);
-    /* background-color: var(--header-color); */
+    /* background: linear-gradient(#0C1127, #673F3B); */
+    background-color: var(--header-color);
     color: white;
     height: 100vh;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -72,8 +72,7 @@ body {
     margin: 8px 15px 0 0;
 }
 
-#demo-btn {
-    /* border: 2px solid var(--accent-color); */
+#download-btn {
     background-color: var(--accent-color);
     border-radius: 40px;
     color: var(--header-color);
@@ -82,6 +81,8 @@ body {
     margin: 0 0 0 28px;
     width: fit-content;
 }
+
+
 
 header {
     background-color: var(--header-color);
@@ -290,7 +291,7 @@ Home welcome section
     margin-top: 30px;
 }
 
-.demo-btn {
+/* .demo-btn {
     background-color: var(--accent-color);
     border-radius: 40px;
     color: var(--header-color);
@@ -300,9 +301,10 @@ Home welcome section
     border: 1px solid var(--accent-color);
     text-decoration: none;
     font-size: 18px;
-}
+} */
 
-.feature-btn {
+.feature-btn,
+.demo-btn {
     background-color: var(--background-color);
     border-radius: 40px;
     color: var(--accent-color);
@@ -312,10 +314,14 @@ Home welcome section
     border: 1px solid var(--accent-color);
     text-decoration: none;
     font-size: 18px;
+    transition: background-color 0.3s, color 0.3s;
 }
 
-.demo-btn:hover, .feature-btn:hover {
-    text-decoration: underline;
+.demo-btn:hover,
+.feature-btn:hover {
+    /* text-decoration: underline; */
+    background-color: var(--accent-color);
+    color: var(--header-color);
 }
 
 
@@ -561,7 +567,7 @@ Home Contact Section
 #contact {
     /* border-top: 3px solid var(--header-color); */
     /* margin-top: 40px; */
-    padding: 40px 0;
+    /* padding: 40px 0; */
     width: 100%;
     max-width: 1250px;
     margin: 20px auto;
@@ -571,6 +577,7 @@ Home Contact Section
     display: flex;
     align-items: center;
     flex-wrap: wrap;
+    width: 340px;
 }
 
 .contact-name {
@@ -601,7 +608,9 @@ Home Contact Section
     height: 220px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: top;
+    margin-top: 10px;
+    gap: 10px;
 }
 
 .contact-img {
@@ -612,7 +621,7 @@ Home Contact Section
 .contact-email,
 .contact-phone {
     font-size: 18px;
-    padding: 0px 50px;
+    padding: 0px 0px;
     margin: 10px 0;
     display: flex;
     align-items: center;
@@ -626,6 +635,13 @@ Home Contact Section
     margin-right: 10px;
 }
 
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 400px;
+    max-width: 100%;
+}
 
 #why-data-demon {
     width: 100%;
@@ -694,8 +710,12 @@ Features Page
 *********************************** */
 #features,
 #download,
-#resources {
-    margin: 40px 30px;
+#contact {
+    /* margin: 40px 30px; */
+    width: 100%;
+    max-width: 1250px;
+    margin: 60px auto;
+
     /* border: 1px solid hotpink; */
 }
 
@@ -745,10 +765,6 @@ Features Page
     align-items: center;
     /* border: 1px solid turquoise; */
     width: 100%;
-}
-
-.feature-text {
-    max-width: 500px;
 }
 
 .feature-text h3 {
@@ -966,4 +982,72 @@ Resources in Downloads Page
     color: var(--accent-color);
     font-weight: 500;
     text-decoration: underline;
+}
+
+/* FEATURES PAGE REFORMAT STYLE TESTING */
+#features-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-bottom: 40px;
+
+    border-radius: 8px;
+    padding: 0px 20px;
+}
+
+.features-header {
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--light-text-color);
+}
+
+/* Style the tab */
+
+.feature-tabs {
+    background-color: var(--header-color);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 300px;
+    height: 100%;
+    padding: 10px;
+    gap: 10px;
+}
+
+/* Style the buttons that are used to open the tab content */
+.feature-tabs button {
+    background-color: var(--header-color);
+    color: var(--text-color);
+    font-size: 18px;
+    padding: 22px 16px;
+    width: 100%;
+    border: none;
+    outline: none;
+    text-align: left;
+    cursor: pointer;
+    display: block;
+    border-radius: 4px;
+}
+
+/* Change background color of buttons on hover */
+.feature-tabs button:hover,
+.feature-tabs button:active {
+    background-color: var(--background-color);
+
+}
+
+/* Create an active/current "tab button" class */
+.feature-tabs button.active {
+    background-color: var(--background-color);
+    text-decoration: underline;
+}
+
+.feature-content {
+    width: 100%;
+}
+
+.feature-text img {
+    width: 100%;
 }
