@@ -38,10 +38,27 @@
             <div>
                 <h2>Everything Your Fire Department Needs</h2>
                 <p>One System. Less Paperwork. Better Records. Simpler Reporting</p>
-                <img id="dd-main-menu" src="images/Home Screen.png" alt="">
+
+                <div class="feature-tabs">
+                    <button class="tablinks active" onClick="openTab(event, 'home-screen')">Home Screen</button>
+                    <button class="tablinks" onClick="openTab(event, 'fire-reporting')">Incident Reporting</button>
+                    <button class="tablinks" onClick="openTab(event, 'membership')">Personnel</button>
+                    <button class="tablinks" onClick="openTab(event, 'equipment-maintenance')">Equipment</button>
+                    <button class="tablinks" onClick="openTab(event, 'attendance')">Reports</button>
+                </div>
             </div>
             <div class="feature-panel">
-                <div class="feature" id="membership">
+                <div class="feature-content active" id="home-screen">
+                    <div class="feature-text">
+                        <h3>Enter Information Once. Use It Everywhere</h3>
+                    <p>CAD &rarr; Incident &rarr; Personnel/Apparatus &rarr; NERIS &rarr; Reports</p>
+                    <p><strong>Capabilities Include:</strong> <br>Incident reporting, NERIS, Membership, Training, Attendance,
+OSHA, LOSAP, Calendar, Equipment, Apparatus maintenance, SCBA, Fuel, Water, ID badges,
+Accountability, Reports, CAD integration</p>
+                    </div>
+                    <img id="dd-main-menu" src="images/Home Screen.png" alt="">
+                </div>
+                <div class="feature-content" id="membership">
                     <div class="feature-text">
                         <h3>Personnel & Membership</h3>
                         <p>Member records, certifications, training, attendance, physicals, emergency contacts, badges and accountability. </p>
@@ -61,10 +78,8 @@
                         <img src="images/Members.png" alt="">
                     </div>
                 </div>
-                <div class="feature" id="attendance">
-                    <div class="feature-img-frame">
-                        <img src="images/Event Attendance.png" alt="">
-                    </div>
+                <div class="feature-content" id="attendance">
+
                     <div class="feature-text">
                         <h3>Reports & Analytics</h3>
                         <p>Incident reports, response times, training, attendance, equipment, maintenance, membership and department statistics.</p>
@@ -78,8 +93,11 @@
                                 for a total of all calls credited for and attended.</li>
                         </ul>
                     </div>
+                    <div class="feature-img-frame">
+                        <img src="images/Event Attendance.png" alt="">
+                    </div>
                 </div>
-                <div class="feature" id="fire-reporting">
+                <div class="feature-content" id="fire-reporting">
                     <div class="feature-text">
                         <h3>Incident & NERIS Reporting</h3>
                         <p>CAD integration, guided reporting, validation, NERIS submission, incident history, reports.</p>
@@ -103,10 +121,8 @@
                         <img src="images/NERIS_Incidents_Screen_Shot.png" alt="NERIS Incidents">
                     </div>
                 </div>
-                <div class="feature" id="equipment-maintenance">
-                    <div class="feature-img-frame">
-                        <img src="images/Inventory_checklist.png" alt="Equipment Inventory and Maintenance">
-                    </div>
+                <div class="feature-content" id="equipment-maintenance">
+                    
                     <div class="feature-text">
                         <h3>Equipment & Apparatus</h3>
                         <p>Inventory, inspections, maintenance, repairs, SCBA, cylinders, fuel and apparatus records.</p>
@@ -123,6 +139,9 @@
                                 Recorded and used to generate maintenance and financial reports.
                             </li>
                         </ul>
+                    </div>
+                    <div class="feature-img-frame">
+                        <img src="images/Inventory_checklist.png" alt="Equipment Inventory and Maintenance">
                     </div>
                 </div>
             </div>
